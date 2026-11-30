@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T14:58:53.275Z",
+  "updatedAt": "2026-11-30T18:15:28.812Z",
   "kpis": {
     "followers": {
-      "value": 8190
+      "value": 8200
     },
     "downloads": {
-      "value": 791
+      "value": 739
     },
     "episodes": {
       "value": 156
@@ -17,23 +17,23 @@
   "youtube": [
     [
       "Subscribers",
-      "8,190"
+      "8,200"
     ],
     [
       "Total views",
-      "379,625"
+      "380,606"
     ],
     [
       "Views (30d)",
-      "791"
+      "739"
     ],
     [
       "Avg. duration",
-      "0:29"
+      "0:30"
     ],
     [
       "Likes (30d)",
-      "30"
+      "29"
     ],
     [
       "Comments (30d)",
@@ -113,7 +113,7 @@
     },
     {
       "month": "Nov '26",
-      "yt": 791,
+      "yt": 739,
       "ap": 0,
       "sp": 0
     }
@@ -122,17 +122,17 @@
     {
       "title": "#106 130 Million Meals made by Robots: Rajat Bhageria of Chef Robotics",
       "date": "Sep 1, 2026",
-      "plays": "710"
+      "plays": "716"
+    },
+    {
+      "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
+      "date": "Jul 15, 2026",
+      "plays": "186"
     },
     {
       "title": "Writing the Most Useful Elon Book #bookofelon #elonmusk #elonbook",
       "date": "Jul 25, 2026",
       "plays": "183"
-    },
-    {
-      "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
-      "date": "Jul 15, 2026",
-      "plays": "178"
     },
     {
       "title": "Elon Musk's Rule: Delete Before You Optimize #elonmusk #engineering #spacex #tesla",
@@ -142,7 +142,7 @@
     {
       "title": "What Makes Eric Jorgenson's Books Different?",
       "date": "Sep 24, 2026",
-      "plays": "160"
+      "plays": "163"
     }
   ]
 }

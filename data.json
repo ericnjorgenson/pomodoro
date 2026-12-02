@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T18:15:28.812Z",
+  "updatedAt": "2026-12-02T01:05:32.505Z",
   "kpis": {
     "followers": {
-      "value": 8200
+      "value": 8230
     },
     "downloads": {
-      "value": 739
+      "value": 754
     },
     "episodes": {
       "value": 156
@@ -17,15 +17,15 @@
   "youtube": [
     [
       "Subscribers",
-      "8,200"
+      "8,230"
     ],
     [
       "Total views",
-      "380,606"
+      "381,439"
     ],
     [
       "Views (30d)",
-      "739"
+      "754"
     ],
     [
       "Avg. duration",
@@ -116,18 +116,24 @@
       "yt": 739,
       "ap": 0,
       "sp": 0
+    },
+    {
+      "month": "Dec '26",
+      "yt": 754,
+      "ap": 0,
+      "sp": 0
     }
   ],
   "topEpisodes": [
     {
       "title": "#106 130 Million Meals made by Robots: Rajat Bhageria of Chef Robotics",
       "date": "Sep 1, 2026",
-      "plays": "716"
+      "plays": "719"
     },
     {
       "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
       "date": "Jul 15, 2026",
-      "plays": "186"
+      "plays": "187"
     },
     {
       "title": "Writing the Most Useful Elon Book #bookofelon #elonmusk #elonbook",
@@ -142,7 +148,7 @@
     {
       "title": "What Makes Eric Jorgenson's Books Different?",
       "date": "Sep 24, 2026",
-      "plays": "163"
+      "plays": "165"
     }
   ]
 }

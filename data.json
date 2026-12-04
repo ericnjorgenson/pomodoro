@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T06:08:18.085Z",
+  "updatedAt": "2026-12-04T14:15:50.203Z",
   "kpis": {
     "followers": {
-      "value": 8240
+      "value": 8260
     },
     "downloads": {
-      "value": 737
+      "value": 655
     },
     "episodes": {
       "value": 156
@@ -17,23 +17,23 @@
   "youtube": [
     [
       "Subscribers",
-      "8,240"
+      "8,260"
     ],
     [
       "Total views",
-      "382,086"
+      "383,139"
     ],
     [
       "Views (30d)",
-      "737"
+      "655"
     ],
     [
       "Avg. duration",
-      "0:29"
+      "0:30"
     ],
     [
       "Likes (30d)",
-      "28"
+      "26"
     ],
     [
       "Comments (30d)",
@@ -119,7 +119,7 @@
     },
     {
       "month": "Dec '26",
-      "yt": 737,
+      "yt": 655,
       "ap": 0,
       "sp": 0
     }
@@ -128,7 +128,7 @@
     {
       "title": "#106 130 Million Meals made by Robots: Rajat Bhageria of Chef Robotics",
       "date": "Sep 1, 2026",
-      "plays": "723"
+      "plays": "725"
     },
     {
       "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T22:48:17.020Z",
+  "updatedAt": "2026-12-12T21:29:55.519Z",
   "kpis": {
     "followers": {
-      "value": 8330
+      "value": 8340
     },
     "downloads": {
-      "value": 909
+      "value": 980
     },
     "episodes": {
       "value": 156
@@ -17,15 +17,15 @@
   "youtube": [
     [
       "Subscribers",
-      "8,330"
+      "8,340"
     ],
     [
       "Total views",
-      "389,216"
+      "390,180"
     ],
     [
       "Views (30d)",
-      "909"
+      "980"
     ],
     [
       "Avg. duration",
@@ -119,7 +119,7 @@
     },
     {
       "month": "Dec '26",
-      "yt": 909,
+      "yt": 980,
       "ap": 0,
       "sp": 0
     }
@@ -128,17 +128,17 @@
     {
       "title": "130 Million Meals made by Robots: Rajat Bhageria of Chef Robotics",
       "date": "Sep 1, 2026",
-      "plays": "747"
+      "plays": "749"
     },
     {
       "title": "Founding The Next SpaceX: Mike Grace of Longshot",
       "date": "Dec 8, 2026",
-      "plays": "292"
+      "plays": "347"
     },
     {
       "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
       "date": "Jul 15, 2026",
-      "plays": "193"
+      "plays": "194"
     },
     {
       "title": "Writing the Most Useful Elon Book #bookofelon #elonmusk #elonbook",

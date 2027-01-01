@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T13:51:18.056Z",
+  "updatedAt": "2027-01-01T14:27:24.252Z",
   "kpis": {
     "followers": {
       "value": 8520
     },
     "downloads": {
-      "value": 1148
+      "value": 1093
     },
     "episodes": {
       "value": 156
@@ -21,15 +21,15 @@
     ],
     [
       "Total views",
-      "407,774"
+      "408,730"
     ],
     [
       "Views (30d)",
-      "1,148"
+      "1,093"
     ],
     [
       "Avg. duration",
-      "19:38"
+      "22:02"
     ],
     [
       "Likes (30d)",
@@ -122,33 +122,39 @@
       "yt": 1148,
       "ap": 0,
       "sp": 0
+    },
+    {
+      "month": "Jan '27",
+      "yt": 1093,
+      "ap": 0,
+      "sp": 0
     }
   ],
   "topEpisodes": [
     {
       "title": "130 Million Meals made by Robots: Rajat Bhageria of Chef Robotics",
       "date": "Sep 1, 2026",
-      "plays": "778"
+      "plays": "781"
     },
     {
       "title": "Founding The Next SpaceX: Mike Grace of Longshot",
       "date": "Dec 8, 2026",
-      "plays": "452"
+      "plays": "456"
     },
     {
       "title": "#108 ​The Man Who Talks to Plants: Justin Mast of Electric Plant Company",
       "date": "Dec 22, 2026",
-      "plays": "212"
+      "plays": "217"
+    },
+    {
+      "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
+      "date": "Jul 15, 2026",
+      "plays": "202"
     },
     {
       "title": "Writing the Most Useful Elon Book #bookofelon #elonmusk #elonbook",
       "date": "Jul 25, 2026",
-      "plays": "187"
-    },
-    {
-      "title": "What Makes Eric Jorgenson's Books Different?",
-      "date": "Sep 24, 2026",
-      "plays": "181"
+      "plays": "188"
     }
   ]
 }

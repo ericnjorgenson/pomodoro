@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T14:27:24.252Z",
+  "updatedAt": "2027-01-02T12:58:11.896Z",
   "kpis": {
     "followers": {
-      "value": 8520
+      "value": 8530
     },
     "downloads": {
-      "value": 1093
+      "value": 1101
     },
     "episodes": {
       "value": 156
@@ -17,15 +17,15 @@
   "youtube": [
     [
       "Subscribers",
-      "8,520"
+      "8,530"
     ],
     [
       "Total views",
-      "408,730"
+      "409,676"
     ],
     [
       "Views (30d)",
-      "1,093"
+      "1,101"
     ],
     [
       "Avg. duration",
@@ -125,7 +125,7 @@
     },
     {
       "month": "Jan '27",
-      "yt": 1093,
+      "yt": 1101,
       "ap": 0,
       "sp": 0
     }
@@ -139,22 +139,22 @@
     {
       "title": "Founding The Next SpaceX: Mike Grace of Longshot",
       "date": "Dec 8, 2026",
-      "plays": "456"
+      "plays": "459"
     },
     {
       "title": "#108 ​The Man Who Talks to Plants: Justin Mast of Electric Plant Company",
       "date": "Dec 22, 2026",
-      "plays": "217"
-    },
-    {
-      "title": "Elon Thinks Like Both an Engineer and an Economist #elonmusk #tesla #spacex #founders",
-      "date": "Jul 15, 2026",
-      "plays": "202"
+      "plays": "221"
     },
     {
       "title": "Writing the Most Useful Elon Book #bookofelon #elonmusk #elonbook",
       "date": "Jul 25, 2026",
       "plays": "188"
+    },
+    {
+      "title": "What Makes Eric Jorgenson's Books Different?",
+      "date": "Sep 24, 2026",
+      "plays": "181"
     }
   ]
 }
